@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>My Task Manager</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <div class="todo-container">
+            <h2>My Task Manager 📋</h2>
+
+            <div class="input-section">
+                <input
+                    type="text"
+                    id="todo-input"
+                    placeholder="Yahan apna task likhen..."
+                />
+                <button id="add-btn">Add Task</button>
+            </div>
+
+            <div class="table-section">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Task Description</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="task-table-body"></tbody>
+                </table>
+            </div>
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+</html>

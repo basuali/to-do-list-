@@ -1,0 +1,171 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Container with Entry Animation */
+.todo-container {
+    width: 100%;
+    max-width: 500px;
+    animation: fadeInDown 0.8s ease-out;
+}
+
+/* 1st Box: Input Area */
+.input-section {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    margin-bottom: 25px;
+    display: flex;
+    gap: 12px;
+    transition: transform 0.3s ease;
+}
+
+.input-section:hover {
+    transform: translateY(-5px);
+}
+
+input {
+    flex: 1;
+    padding: 12px 15px;
+    border: 2px solid #eee;
+    border-radius: 10px;
+    outline: none;
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+
+input:focus {
+    border-color: #667eea;
+}
+
+#add-btn {
+    padding: 12px 25px;
+    background: #667eea;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#add-btn:hover {
+    background: #764ba2;
+    box-shadow: 0 5px 15px rgba(118, 75, 162, 0.4);
+}
+
+/* 2nd Box: Table Area */
+.table-section {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    text-align: left;
+    color: #764ba2;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-bottom: 2px solid #f0f0f0;
+    padding: 12px;
+}
+
+/* Row Animation */
+tr {
+    animation: slideIn 0.5s ease-out forwards;
+}
+
+td {
+    padding: 15px 12px;
+    border-bottom: 1px solid #f8f8f8;
+    color: #444;
+}
+
+/* Interactive Button Styling */
+.status-btn {
+    padding: 8px 18px;
+    border-radius: 30px;
+    border: 2px solid;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 12px;
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.status-btn:active {
+    transform: scale(0.9);
+}
+
+.not-done {
+    background: transparent;
+    color: #ff5e5e;
+    border-color: #ff5e5e;
+}
+
+.not-done:hover {
+    background: #ff5e5e;
+    color: white;
+}
+
+.done {
+    background: #38a169;
+    color: white;
+    border-color: #38a169;
+    transform: scale(1.05);
+}
+
+/* Task Text Effects */
+.task-cell {
+    font-size: 16px;
+    transition: all 0.4s ease;
+}
+
+.completed-text {
+    text-decoration: line-through;
+    color: #bbb;
+    font-style: italic;
+}
+
+/* Keyframes for Animations */
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
